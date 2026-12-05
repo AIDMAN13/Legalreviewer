@@ -1,0 +1,333 @@
+---
+titulo: Contrato de prestación de servicios de desarrollo de software
+autor: Caso de prueba sintético — Collegium
+tipo: contrato
+tradicion: occidental
+disciplina: derecho
+jurisdiccion: Colombia
+idioma: es
+fecha: "2026-02-14"
+version: "3.0"
+---
+
+# CONTRATO DE PRESTACIÓN DE SERVICIOS DE DESARROLLO DE SOFTWARE
+
+**NEXO DIGITAL S.A.S.**, sociedad comercial constituida mediante escritura pública
+No. 4.512 de la Notaría 18 de Bogotá, NIT 901.234.567-8, representada legalmente por
+**Andrea Salcedo Ríos**, identificada con cédula de ciudadanía No. 1.020.304.050, en
+calidad de Proveedor, y
+
+**FUNDACIÓN HORIZONTE PARA LA EDUCACIÓN**, entidad sin ánimo de lucro con NIT
+900.876.543-2, representada por **Carlos Peña Marín**, identificado con cédula de
+ciudadanía No. 79.654.321, en calidad de Cliente,
+
+celebran el presente contrato, que se regirá por las siguientes cláusulas:
+
+## 1. Objeto
+
+1.1. El Proveedor se obliga a diseñar, desarrollar, implementar y poner en
+funcionamiento una plataforma web de gestión académica, conforme a las
+especificaciones del **Anexo I**.
+
+1.2. El objeto comprende además los servicios de soporte y mantenimiento descritos
+en el **Anexo II**.
+
+1.3. Forman parte integrante de este contrato los Anexos I, II y III.
+
+## 2. Alcance del trabajo
+
+2.1. El alcance inicial corresponde a los módulos de registro de estudiantes,
+gestión de notas, reportes y portal de consulta.
+
+2.2. Se entienden incluidos en el precio todos los ajustes, correcciones y
+funcionalidades adicionales que el Cliente solicite durante la ejecución del
+contrato, siempre que sean razonables y conexos al objeto.
+
+2.3. El Proveedor no podrá ceder el presente contrato sin autorización previa y
+escrita del Cliente.
+
+2.4. El Proveedor podrá subcontratar total o parcialmente la ejecución del contrato
+sin necesidad de autorización del Cliente.
+
+## 3. Precio y forma de pago
+
+3.1. El valor total del contrato es de **USD 48.000** (cuarenta y ocho mil dólares
+de los Estados Unidos de América).
+
+3.2. El precio pactado es un precio cerrado y todo incluido; no habrá lugar a
+reajustes, adicionales ni cobros extraordinarios.
+
+3.3. El pago se efectuará en pesos colombianos mediante transferencia bancaria, así:
+
+  a) 30% a la firma del contrato;
+  b) 40% contra entrega de la primera fase;
+  c) 30% contra aceptación final.
+
+3.4. Los valores indicados no incluyen el impuesto al valor agregado (IVA), que se
+facturará adicionalmente cuando corresponda.
+
+3.5. Las facturas deberán pagarse dentro de los treinta (30) días calendario
+siguientes a su radicación.
+
+3.6. En caso de mora, el Cliente reconocerá intereses a la tasa del tres por ciento
+(3%) mensual sobre el saldo pendiente.
+
+## 4. Plazo de ejecución
+
+4.1. El plazo de ejecución será de **seis (6) meses** contados a partir de la firma
+del acta de inicio.
+
+4.2. El plazo podrá prorrogarse por acuerdo escrito de las partes.
+
+## 5. Entregas y aceptación
+
+5.1. El Proveedor entregará los productos en las fechas previstas en el Anexo I.
+
+5.2. El Cliente dispondrá de **cuarenta y ocho (48) horas** para revisar cada
+entrega. Vencido ese término sin objeción escrita, la entrega se entenderá
+aceptada en su totalidad.
+
+5.3. Las observaciones del Cliente deberán ser atendidas por el Proveedor en un
+plazo máximo de cinco (5) días hábiles.
+
+## 6. Obligaciones del Proveedor
+
+6.1. Ejecutar el contrato con personal idóneo y con la diligencia propia de su
+actividad.
+
+6.2. Entregar documentación técnica y manuales de usuario en español.
+
+6.3. Guardar reserva sobre la información del Cliente conforme a la cláusula 10.
+
+6.4. Informar de inmediato cualquier retraso que pueda afectar el cronograma.
+
+## 7. Obligaciones del Cliente
+
+7.1. Pagar el precio en la forma pactada.
+
+7.2. Designar un coordinador con capacidad de decisión para las validaciones.
+
+7.3. Suministrar la información y los accesos necesarios para la ejecución.
+
+7.4. Abstenerse de contratar, durante la vigencia del contrato y por los dos (2)
+años siguientes, a cualquier empleado o contratista del Proveedor que haya
+participado en el proyecto.
+
+## 8. Responsabilidad
+
+8.1. La responsabilidad total del Proveedor, por cualquier causa, se limita al
+**diez por ciento (10%)** del valor del contrato.
+
+8.2. La limitación del numeral anterior no aplica a los daños causados por dolo o
+culpa grave del Proveedor.
+
+8.3. El Cliente mantendrá indemne al Proveedor frente a cualquier reclamación de
+terceros derivada del uso de la plataforma, **incluida la derivada de la propia
+negligencia del Proveedor**.
+
+8.4. El Proveedor no será responsable por lucro cesante, pérdida de datos ni daño
+emergente, cualquiera sea su origen.
+
+## 9. Propiedad intelectual
+
+9.1. Las obras, software, documentos y demás creaciones desarrolladas
+específicamente para el Cliente en ejecución del contrato se transferirán a este
+una vez pagada la totalidad del precio.
+
+9.2. Quedan excluidos de la transferencia los componentes preexistentes del
+Proveedor y las herramientas de uso general, cuya titularidad conserva el
+Proveedor conforme al **Anexo III**.
+
+9.3. El Proveedor conserva el derecho de reutilizar, modificar y licenciar a
+terceros, sin limitación alguna, los componentes genéricos, librerías y marcos de
+trabajo incorporados en la solución, aun cuando hayan sido adaptados para el
+Cliente.
+
+9.4. El Cliente no podrá realizar ingeniería inversa, descompilar ni modificar el
+software sin autorización escrita del Proveedor.
+
+## 10. Confidencialidad
+
+10.1. Las partes se obligan a mantener en reserva la información confidencial
+intercambiada con ocasión del contrato.
+
+10.2. La obligación de confidencialidad subsistirá durante **tres (3) años**
+contados desde la terminación del contrato.
+
+10.3. No se considera confidencial la información que sea de dominio público, que
+la parte receptora ya conocía o que deba revelarse por mandato legal.
+
+10.4. El Proveedor podrá revelar información del Cliente a sus subcontratistas y
+proveedores de servicios en la nube, sin necesidad de autorización, para la
+ejecución del contrato.
+
+## 11. Protección de datos personales
+
+11.1. El Proveedor tratará los datos personales a los que tenga acceso únicamente
+para la ejecución del contrato y conforme a la Ley 1581 de 2012.
+
+11.2. El Proveedor no podrá transferir ni transmitir datos personales a terceros
+ubicados en el exterior sin autorización previa y escrita del Cliente.
+
+11.3. El Proveedor podrá alojar y procesar la información en servidores ubicados
+en cualquier país, a su discreción, sin que ello requiera autorización adicional.
+
+11.4. El Proveedor implementará medidas de seguridad "razonables" según los
+estándares de la industria.
+
+## 12. Terminación
+
+12.1. El Cliente podrá terminar el contrato en cualquier momento, sin expresión de
+causa y sin penalidad, mediante aviso escrito con **cinco (5) días** de antelación.
+
+12.2. El Proveedor solo podrá terminar el contrato por incumplimiento del Cliente,
+previo requerimiento escrito y plazo de subsanación de **sesenta (60) días**
+hábiles.
+
+12.3. En caso de terminación, el Cliente pagará únicamente los productos
+efectivamente entregados y aceptados.
+
+12.4. Las sumas ya pagadas por el Cliente no serán objeto de reembolso, salvo el
+anticipo no ejecutado, que se devolverá en un plazo de noventa (90) días.
+
+12.5. La terminación no exonera a las partes de las obligaciones de
+confidencialidad y propiedad intelectual.
+
+## 13. Garantías
+
+13.1. El Proveedor garantiza que el software funcionará sustancialmente conforme
+al Anexo I durante **noventa (90) días** siguientes a la aceptación final.
+
+13.2. El Proveedor corregirá sin costo los defectos reprochables reportados dentro
+del periodo de garantía.
+
+13.3. La garantía no cubre defectos derivados de modificaciones realizadas por el
+Cliente o por terceros.
+
+13.4. Vencido el periodo de garantía, todo soporte se prestará conforme al Anexo
+II y se facturará por separado.
+
+## 14. Ley aplicable y solución de controversias
+
+14.1. Este contrato se rige por las leyes del **Estado de Delaware, Estados
+Unidos de América**.
+
+14.2. Cualquier controversia se resolverá mediante arbitraje administrado por la
+**American Arbitration Association**, con sede en **Miami, Florida**.
+
+14.3. Las partes renuncian a cualquier otro fuero y aceptan la **jurisdicción
+exclusiva de los jueces de Bogotá D.C.** para los asuntos no arbitrables.
+
+## 15. Notificaciones
+
+15.1. Toda notificación deberá dirigirse por correo certificado a las direcciones
+indicadas en el encabezado del contrato.
+
+15.2. Las comunicaciones operativas podrán realizarse por correo electrónico a la
+dirección **[correo del coordinador]**, que el Cliente designará oportunamente.
+
+15.3. Las notificaciones surtirán efecto al día siguiente de su recepción.
+
+## 16. Disposiciones generales
+
+16.1. El presente contrato constituye el acuerdo íntegro entre las partes y
+reemplaza cualquier entendimiento anterior sobre la misma materia.
+
+16.2. Toda modificación requerirá acuerdo escrito firmado por ambas partes.
+
+16.3. Si alguna cláusula resultare nula, las demás conservarán su validez.
+
+16.4. Este contrato se firma en dos ejemplares de igual valor.
+
+En constancia, se firma en Bogotá D.C., a los catorce (14) días del mes de febrero
+de 2026.
+
+_____________________________
+**NEXO DIGITAL S.A.S.**
+Andrea Salcedo Ríos
+Representante legal
+
+_____________________________
+**FUNDACIÓN HORIZONTE PARA LA EDUCACIÓN**
+Carlos Peña Marín
+Representante legal
+
+---
+
+## ANEXO I — Especificaciones, cronograma y presupuesto
+
+### I.1. Módulos contratados
+
+| Módulo | Descripción | Horas estimadas |
+|---|---|---|
+| Registro de estudiantes | Matrícula, datos básicos, documentos | 320 |
+| Gestión de notas | Registro, cálculo y actas | 260 |
+| Reportes | Reportes operativos y exportación | 180 |
+| Portal de consulta | Acceso para estudiantes y docentes | 240 |
+| Integración contable | Interfaz con sistema financiero | 120 |
+| **Total** | | **1.120 horas** |
+
+### I.2. Cronograma
+
+| Fase | Actividad | Inicio | Fin |
+|---|---|---|---|
+| 1 | Descubrimiento y diseño | 2 de marzo de 2026 | 30 de abril de 2026 |
+| 2 | Desarrollo de módulos base | 1 de mayo de 2026 | 31 de julio de 2026 |
+| 3 | Integración y pruebas | 1 de agosto de 2026 | 30 de septiembre de 2026 |
+| 4 | Despliegue y capacitación | 1 de octubre de 2026 | 31 de octubre de 2026 |
+
+### I.3. Presupuesto
+
+| Concepto | Valor (USD) |
+|---|---|
+| Fase 1 — Descubrimiento y diseño | 8.000 |
+| Fase 2 — Desarrollo | 20.000 |
+| Fase 3 — Integración y pruebas | 14.000 |
+| Fase 4 — Despliegue y capacitación | 10.000 |
+| **Total** | **52.000** |
+
+### I.4. Criterios de aceptación
+
+- Cobertura de pruebas automatizadas no inferior al 70%.
+- Manual de usuario y documentación técnica entregados.
+- Capacitación de al menos dos sesiones al personal del Cliente.
+
+---
+
+## ANEXO II — Niveles de servicio, soporte y aceptación
+
+### II.1. Disponibilidad
+
+El Proveedor garantiza una disponibilidad mensual del **99,9%**, medida sobre el
+servicio en producción, excluyendo mantenimientos programados.
+
+### II.2. Soporte
+
+| Nivel | Descripción | Tiempo de respuesta | Horario |
+|---|---|---|---|
+| Crítico | Servicio caído | 4 horas | 24/7 |
+| Alto | Función principal afectada | 8 horas hábiles | L-V 8:00-18:00 |
+| Medio | Función secundaria afectada | 2 días hábiles | L-V 8:00-18:00 |
+| Bajo | Consultas y mejoras | 5 días hábiles | L-V 8:00-18:00 |
+
+### II.3. Pruebas de aceptación
+
+El Cliente dispondrá de **diez (10) días hábiles** para ejecutar las pruebas de
+aceptación de cada entrega y comunicar por escrito sus observaciones.
+
+### II.4. Créditos de servicio
+
+Si el Proveedor no alcanza la disponibilidad comprometida, otorgará créditos sobre
+la factura del mes siguiente, hasta un máximo del **cinco por ciento (5%)** de la
+mensualidad. La aplicación de créditos constituye el único remedio del Cliente y no
+configura incumplimiento del contrato.
+
+### II.5. Confidencialidad
+
+Las obligaciones de confidencialidad del Anexo II subsistirán por **cinco (5) años**
+desde la terminación del contrato.
+
+### II.6. Equipo
+
+El Proveedor asignará un líder de proyecto con dedicación del 50% y un equipo de
+desarrollo de al menos cuatro personas durante la fase 2.
